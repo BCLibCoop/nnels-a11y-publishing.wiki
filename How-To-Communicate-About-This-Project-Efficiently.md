@@ -1,8 +1,9 @@
 # About issues, email and sub-tasks
 
-I've created a 'to do' issue record for each of the requirements (you can click on the #1, #2, ... after their title to visit those issues records). They're like 'job tickets'.  
 
-The idea is that each of these issues is a starting point; some of these will be split up in multiple sub-tasks (e.g. 'Dramatically Clean up CSS' will have to be separated into multiple courses of action that all contribute to the end-result). 
+The idea is that each of the issues in the requirements list is a starting point. 
+
+Over time, some of these will be split up in multiple sub-tasks (e.g. 'Dramatically Clean up CSS' will have to be separated into multiple courses of action that all contribute to the end-result). 
 
 A few basic rules:
 
