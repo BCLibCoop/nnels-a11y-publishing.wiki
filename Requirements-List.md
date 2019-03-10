@@ -10,7 +10,7 @@ This requirements list comes from feedback from the Publishers Summit.
 
 I've created a 'to do' issue record for each of the requirements (you can click on the #1, #2, ... after their title to visit those issues records). They're like 'job tickets'.  
 
-## Things I need to do post InDesign export for a11y
+## Things to be done after InDesign export for a11y
 
 - Clean out InDesign overrides on character, paragraph, cell, and object styles. [#1](https://github.com//BCLibCoop/nnels-a11y-publishing/issues/1)
 - Add a meaningful title to the HTML file. [#2](https://github.com//BCLibCoop/nnels-a11y-publishing/issues/2)
