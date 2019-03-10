@@ -1,10 +1,14 @@
-This requirements list comes from feedback from the Publishers Summit.
+# Preamble
 
 Make sure to read
 
 [How To Communicate About This Project Efficiently](/BCLibCoop/nnels-a11y-publishing/wiki/How-To-Communicate-About-This-Project-Efficiently)
 
 # Requirements
+
+This requirements list comes from feedback from the Publishers Summit.
+
+I've created a 'to do' issue record for each of the requirements (you can click on the #1, #2, ... after their title to visit those issues records). They're like 'job tickets'.  
 
 ## Things I need to do post InDesign export for a11y
 
