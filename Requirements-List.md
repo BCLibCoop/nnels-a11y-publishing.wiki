@@ -4,7 +4,7 @@ This requirements list comes from feedback from the Publishers Summit.
 
 ## About issues, email and sub-tasks
 
-I've created a 'to do' issue record for each of them (you can click the #1, #2, ... to visit those issues). They're like 'job tickets'.  
+I've created a 'to do' issue record for each of the requirements (you can click on the #1, #2, ... after their title to visit those issues records). They're like 'job tickets'.  
 
 The idea is that each of these issues is a starting point; some of these will be split up in multiple sub-tasks (e.g. 'Dramatically Clean up CSS' will have to be separated into multiple courses of action that all contribute to the end-result). 
 
