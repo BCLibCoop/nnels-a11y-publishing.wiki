@@ -21,6 +21,14 @@ If you have sample files, screenshots,... please attach them to the issue.
 
 Some file formats are not accepted, but simply .ZIP-ping them up will allow you to work around that problem.
 
+When attaching files, please first pare them down as much as possible. 
+
+Instead of attaching a full-blown book, you should try and attach a small, mocked up document instead. 
+
+If you can mock up a single-page document with just a single frame and demonstrate the issue using that, rather than a 'real' InDesign document is very helpful. 
+
+Having too much 'real' content would distract from the actual point being made, and makes development and diagnosis a lot harder.
+
 - Split up issues into smaller issues whenever you can. 
 
 Often, when creating or adjusting an issue record, you'll have an urge to add multiple 'to do' items. 
