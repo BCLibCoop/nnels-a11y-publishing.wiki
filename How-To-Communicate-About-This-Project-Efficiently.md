@@ -23,16 +23,15 @@ Some file formats are not accepted, but simply .ZIP-ping them up will allow you 
 
 When attaching files, please first pare them down as much as possible. 
 
+Having too much 'real' content will distract from the actual point being made, and makes development and diagnosis a lot harder.
+
 Instead of attaching a full-blown book, you should try and attach a small, mocked up document instead. 
 
-If you can mock up a single-page document with just a single frame and demonstrate the issue using that, rather than a 'real' InDesign document is very helpful. 
+It is very helpful if you can mock up a single-page document with just a single text frame or so, and demonstrate the issue using a tiny document, rather than a 'real' InDesign document. 
 
-The alternate approach is to make a copy of a large document, then remove most of the content from it, until you cannot make it any smaller without losing the issue you're trying to show.
+An alternate approach is to make a copy of a large document, and then remove most of the content from it, until you cannot make it any smaller without losing the issue you're trying to show. Strip styles, colors, frames, pages, spreads, master pages, XML structure... until you cannot strip any further without making the issue stop occurring.
 
-If possible, switch the documents to use 'standard' Adobe fonts, rather than whatever fonts the document you have at hand is using. It often happens that an issue 'goes away' when a document is opened on a workstation without the necessary fonts, so by switching to standard fonts, and testing whether the issue still occurs, you can increase the odds that the sample document you submit will cause the same issue to occur on the developer's workstation.
-
-
-Having too much 'real' content would distract from the actual point being made, and makes development and diagnosis a lot harder.
+If possible, modify the submitted documents to use 'standard' Adobe fonts, rather than whatever fonts the document you have at hand is using. By switching to standard fonts beforehand, and testing whether the issue still occurs on your end, you can increase the odds that the sample document you submit will cause the same issue to occur on the developer's workstation.
 
 - Split up issues into smaller issues whenever you can. 
 
