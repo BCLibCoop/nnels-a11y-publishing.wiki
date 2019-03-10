@@ -1,7 +1,8 @@
 This requirements list comes from feedback from the Publishers Summit.
 
-# Preamble
+Make sure to read
 
+[How To Communicate About This Project Efficiently](/BCLibCoop/nnels-a11y-publishing/wiki/How-To-Communicate-About-This-Project-Efficiently)
 
 # Requirements
 
