@@ -27,6 +27,11 @@ Instead of attaching a full-blown book, you should try and attach a small, mocke
 
 If you can mock up a single-page document with just a single frame and demonstrate the issue using that, rather than a 'real' InDesign document is very helpful. 
 
+The alternate approach is to make a copy of a large document, then remove most of the content from it, until you cannot make it any smaller without losing the issue you're trying to show.
+
+If possible, switch the documents to use 'standard' Adobe fonts, rather than whatever fonts the document you have at hand is using. It often happens that an issue 'goes away' when a document is opened on a workstation without the necessary fonts, so by switching to standard fonts, and testing whether the issue still occurs, you can increase the odds that the sample document you submit will cause the same issue to occur on the developer's workstation.
+
+
 Having too much 'real' content would distract from the actual point being made, and makes development and diagnosis a lot harder.
 
 - Split up issues into smaller issues whenever you can. 
