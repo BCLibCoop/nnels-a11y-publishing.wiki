@@ -7,17 +7,37 @@ Over time, some of these will be split up in multiple sub-tasks (e.g. 'Dramatica
 
 A few basic rules:
 
-- Avoid email. Any information that can be put into one of these GitHub issues should be there. If you put it in an email it will get lost and won't be visible to all stakeholders. If you put it in a GitHub issue, it becomes part of a searchable database with project-related info. 
+- Avoid email. Any information that can be put into one of these GitHub issues should be typed in there. 
 
-- Please attach any relevant info and sample files to the correct issue. If you have sample files, screenshots,... please attach them to the issue. Some file formats are not accepted, but simply .ZIP-ping them up will allow you to work around that problem.
+If you put any information into an email it *will* get lost. 
 
-- Split up issues into smaller issues whenever you can. Often, when creating or adjusting an issue record, you'll have an urge to add multiple 'to do' items. If you see that an issue has become a 'to do' list with multiple sub-tasks, please split it up. E.g. if you feel tempted to create an issue in the vein of:
+It won't be visible to all stakeholders. 
+
+Instead, if you put it in a GitHub issue, it becomes part of a searchable database with project-related info. 
+
+- Please attach any relevant info and sample files to the correct issue record. 
+
+If you have sample files, screenshots,... please attach them to the issue. 
+
+Some file formats are not accepted, but simply .ZIP-ping them up will allow you to work around that problem.
+
+- Split up issues into smaller issues whenever you can. 
+
+Often, when creating or adjusting an issue record, you'll have an urge to add multiple 'to do' items. 
+
+If you see that an issue has become a 'to do' list with multiple sub-tasks, please split it up. 
+
+E.g. if you feel tempted to create an issue in the vein of:
 ```
 Please fix the problems:
 - Text should be right-aligned
 - InDesign crashes when running
 - When you have time, the output file name should end in '.bla'.
 ```
-that needs to be split into three different issues.
+you should really create three different issue records.
 
-Otherwise, it becomes very hard to decide when a problem is fixed. If we leave the above as a single issue record, it might be that items 1 and 2 are actually fixed, but the minor sub-issue 3 is not, so the whole issue-record remains 'not done'. By splitting it, we have three issue records, two of which are done, and one remaining not done yet, but low priority
+Otherwise, it becomes very hard to decide when a problem is fixed. 
+
+If we leave the above as a single issue record, it might be that sub-items 1 and 2 are actually fixed, but the minor sub-issue 3 is not, so the whole issue-record remains 'not done'. 
+
+By splitting, we would have three issue records, two of which are done, and one remaining not done yet, but low priority, so it's easier to manipulate during progress planning.
