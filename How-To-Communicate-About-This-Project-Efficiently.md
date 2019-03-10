@@ -53,3 +53,12 @@ Otherwise, it becomes very hard to decide when a problem is fixed.
 If we leave the above as a single issue record, it might be that sub-items 1 and 2 are actually fixed, but the minor sub-issue 3 is not, so the whole issue-record remains 'not done'. 
 
 By splitting, we would have three issue records, two of which are done, and one remaining not done yet, but low priority, so it's easier to manipulate during progress planning.
+
+- Try to move forward
+
+Each time an issue can be progressed towards being closed please do so. 
+
+If an issue is assigned to you, the ball is in your camp. When the ball is in your camp, please progress the issue: add any information you can provide, do any work you can do, or if you are the final recipient and the issue is completed, please close the issue.
+
+Once you've done all you can, assign the issue to the person who needs to take over for the next step.
+
