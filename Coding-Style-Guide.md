@@ -1,5 +1,7 @@
 I try to adhere to a number of guidelines. 
 
+Priority#1 is readability. Efficiency is lower in priority. In practice, I've also found that by improving readability, efficiency tends to also improve.
+
 No doubt you'll find a number of cases where the code does not follow these guidelines. 
 
 There are a few rare cases of 'rules are there to be broken', but more often it'll be a 'to do'. I.e. if you spot such issue, the code probably needs some cleanup and review.
