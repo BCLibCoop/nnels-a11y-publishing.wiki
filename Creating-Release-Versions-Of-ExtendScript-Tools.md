@@ -1,6 +1,4 @@
-# Creating a Release Version Of an ExtendScript tool
-
-## Release Version Versus Source Code Version
+# Release Version Versus Source Code Version
 
 All ExtendScripts in this repository are provided in two ways: as a *release version* and as a *source code version*.
 
@@ -24,21 +22,3 @@ With all source code versions of the ExtendScripts in this repo, you should find
 
 Double-clicking this script will collate all source code components and spit out an updated release version of the script at hand.
 
-## Modules And Shared Modules
-
-The various scripts in the repository are built up from a number of distinct modules.
-
-A module is a collection of JavaScript source code which provides a set of related features.
-
-Modules are used to help code re-use, and to help structure the code for readability. 
-
-Shared modules allows us to write a feature set once, and then use it in multiple scripts.
-
-The shared modules are stored in a subfolder called `SharedCode`.
-
-At the time of this writing, two shared modules are available: LOG and UTILS.
-
-In a release version of the script, all modules will be combined into a single .jsx file.
-
-
- 
