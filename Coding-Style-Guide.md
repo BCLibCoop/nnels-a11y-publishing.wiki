@@ -149,6 +149,8 @@ This improves the readability (who likes disassembling a RegExp to figure out wh
 
 # Global Constants Or Variables Names
 
+Global names have a 'rhythm' to them.
+
 Generally, globals are named by where they are, what they are, then what it does or what it is. 
 
 E.g. `UTILS.REGEXP_SPACES`: it's in the module UTILS. It's a RegExp. All other RegExp should also have a name starting with `REGXP_`. 
