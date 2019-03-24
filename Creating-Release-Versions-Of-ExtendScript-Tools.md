@@ -34,7 +34,7 @@ Modules are used to help code re-use, and to help structure the code for readabi
 
 Shared modules allows us to write a feature set once, and then use it in multiple scripts.
 
-The shared modules are stored in a subfolder called 'SharedCode'. 
+The shared modules are stored in a subfolder called `SharedCode`.
 
 At the time of this writing, two shared modules are available: LOG and UTILS.
 
