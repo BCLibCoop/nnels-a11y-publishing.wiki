@@ -146,3 +146,16 @@ var retVal = s.replace(UTILS.REGEXP_SPACES, "");
 ```
 
 This improves the readability (who likes disassembling a RegExp to figure out what it does), speeds up the code (by pre-compiling any RegExp a single time only), and avoids typos (e.g. if you mis-type `STYC.ReportHeder` instead of `STYC.ReportHeader` you will get an `undefined` which should be flagged by the preconditions or try-catch. If you mistype `"ReportHeder"` instead of `"ReportHeader"` in a literal string, that won't cause any debuggable issues).
+
+# Global Constants Or Variables Names
+
+Generally, globals are named by where they are, what they are, then what it does or what it is. 
+
+E.g. `UTILS.REGEXP_SPACES`: it's in the module UTILS. It's a RegExp. All other RegExp should also have a name starting with `REGXP_`. 
+
+If there is a specific unit, it's appended as a suffix.
+
+E.g. `UTILS.TIMEOUT_WAIT_FOR_EXTERNAL_PROCESS_MILLISECONDS`. It's in `UTILS`. It's a `TIMEOUT`. We `WAIT_FOR_EXTERNAL_PROCESS`. It is expressed in `MILLISECONDS`.
+
+
+
