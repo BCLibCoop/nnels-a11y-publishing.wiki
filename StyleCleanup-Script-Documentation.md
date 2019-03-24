@@ -1,4 +1,4 @@
-To download a release version: 
+To download a release version, visit:
 
 https://raw.githubusercontent.com/BCLibCoop/nnels-a11y-publishing/master/ReleaseVersions/StyleCleanup.jsx
 
@@ -15,6 +15,10 @@ The report file will appear next to the InDesign file, but with an '.md' extensi
 If the InDesign file is 'MyFile.indd', the report will be saved in 'MyFile.md'.
 
 If you happen to open an InDesign file created with an older version of InDesign, you will need to re-save the file first before running the script.
+
+More info about installing scripts:
+
+https://indesignsecrets.com/how-to-install-scripts-in-indesign.php
 
 ## Collapsing Styles
 
