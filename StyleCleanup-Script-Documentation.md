@@ -6,6 +6,16 @@ then save this window from your browser.
 
 Make sure to use a file name extension '.jsx'. Some browsers will try to force a '.txt' or '.jsx.txt' file name extension.
 
+This script will generate a report in [Markdown](https://daringfireball.net/projects/markdown/) format, and will create some new paragraph and character styles. 
+
+You will then need to use InDesign to either collapse or rename various styles prior to an export.
+
+The report file will appear next to the InDesign file, but with an '.md' extension. 
+
+If the InDesign file is 'MyFile.indd', the report will be saved in 'MyFile.md'.
+
+If you happen to open an InDesign file created with an older version of InDesign, you will need to re-save the file first before running the script.
+
 ## Collapsing Styles
 
 Part of the method is a function of InDesign. You can delete a character style or paragraph style, and InDesign will ask you whether you want to replace it with another existing style. 
