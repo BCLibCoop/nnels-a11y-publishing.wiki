@@ -38,19 +38,19 @@ In what follows:
 
 The second part of the method is to create named styles for any manual overrides in the text.
 
-If there is some body text, and the InDesign creator manually applied some 'Italic' to a bit of the text, the script will detect this, and create a named style for it (e.g. `ArtificialCharStyle_123`). 
+If there is some body text, and the *InDesign creator* manually applied some *Italic* to a bit of the text, the script will detect this, and create a named style for it (e.g. `ArtificialCharStyle_123`). 
 
-If the InDesign creator made more of the same manual changes, then all will be mapped to the same named style - so all such manual 'Italic' become `ArtificialCharStyle_123`.
+If the *InDesign creator* made more of the same manual changes, then all will be mapped to the same named style. All such manual *Italic* will become `ArtificialCharStyle_123`.
 
-The Ebook creator can run the script, which will remove all manual overrides by the InDesign creator (either for paragraphs or for character runs), and replace them with an artificial style.
+The *Ebook creator* can run the script, which will remove all manual overrides by the *InDesign creator* (either for paragraphs or for character runs), and replace them with an artificial style.
 
 The appearance of the text will probably change somewhat, and the text will reflow a bit.
 
 This is because the script will purposely ignore some more advanced InDesign features (e.g. tracking) when deciding whether two ranges of text have the same manual style override.
 
-For example, imagine the InDesign creator has applied Italic and tightened the tracking on one range of body text, then applied Italic without touching the tracking on a different range of body text. 
+For example, imagine the *InDesign creator* has applied *Italic* and also tightened the tracking on one range of body text, then applied Italic without touching the tracking on a different range of body text. 
 
-When run by the Ebook creator, the script will use the same artificial style for both ranges of text, and one of the two ranges will take on a different tracking setting than it had before, and text will reflow a bit. 
+When run by the *Ebook creator*, the script will use the same artificial style for both ranges of text, and one of the two ranges will take on a different tracking setting than it had before, and text will reflow a bit. 
 
 ## Simplifying Styles And Ranges
 
