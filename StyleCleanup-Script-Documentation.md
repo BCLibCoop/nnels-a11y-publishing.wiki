@@ -36,11 +36,11 @@ I call this operation 'collapsing' styles. If you have `Style1` and `Style2`, th
 
 ## Converting Manual Overrides
 
+The second part of the method is to create named styles for any manual overrides in the text.
+
 In what follows: 
 - *InDesign creator* = person who made the InDesign file
 - *Ebook creator* = person who is converting the InDesign file to an Ebook
-
-The second part of the method is to create named styles for any manual overrides in the text.
 
 If there is some body text, and the *InDesign creator* manually applied some *Italic* to a bit of the text, the script will detect this, and create a named style for it (e.g. `ArtificialCharStyle_123`). 
 
