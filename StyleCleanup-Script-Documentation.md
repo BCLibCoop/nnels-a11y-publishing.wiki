@@ -26,7 +26,11 @@ https://indesignsecrets.com/how-to-install-scripts-in-indesign.php
 
 ## Collapsing Styles
 
-Part of the method is a function of InDesign. You can delete a character style or paragraph style, and InDesign will ask you whether you want to replace it with another existing style. 
+Part of the approach is to use InDesign. 
+
+The script cannot really decide what is relevant and what not, but makes it easier to clean up and remove irrelevant styling. 
+
+You can delete a character style or paragraph style, and InDesign will ask you whether you want to replace it with another existing style. 
 
 I call this operation 'collapsing' styles. If you have `Style1` and `Style2`, then delete `Style2` replacing it with `Style1`, you've effectivelly collapsed the styles into just `Style1`.
 
