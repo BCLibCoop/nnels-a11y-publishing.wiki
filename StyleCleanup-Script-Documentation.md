@@ -105,7 +105,7 @@ A few lines have `1` at the end. This means the attribute on that line is consid
 
 I've selected the attributes I thought were relevant.
 
-The underlying idea is that my choices are not meant to be cast into stone, and the Ebook creator can adjust things and add or remove attributes to be considered.
+The underlying idea is that my choices are not meant to be cast into stone, and the *Ebook creator* can adjust things and add or remove attributes to be considered.
 
 The ones I've set to `1` are:
 ```
@@ -165,9 +165,9 @@ When two InDesign elements have the same hash, they are considered to be 'synony
 
 - It will compare all named paragraph styles and character styles and report any such styles that are 'the same'.
 
-So, if a document has two character styles, say 'Body Emphasis' and 'Sidebar Body Emphasis' the script might report that these two styles, for all intents and purposes, look the same.
+So, if a document has two character styles, say *Body Emphasis* and *Sidebar Body Emphasis*, the script might report that these two styles look the same, for the purpose of Ebook export.
 
-It is then up to the Ebook creator to decide whether these two styles should be 'collapsed' into one or not.
+It is then up to the *Ebook creator* to decide whether these two styles should be 'collapsed' into one or not.
 
 - It will replace all manual overrides by new paragraph or character styles whose name starts with `Artificial...`.
 
