@@ -6,7 +6,9 @@ https://raw.githubusercontent.com/BCLibCoop/nnels-a11y-publishing/master/Release
 
 then save this window from your browser. 
 
-Make sure to use a file name extension `.jsx`. Some browsers will try to force a `.txt` or `.jsx.txt` file name extension.
+Make sure to use a file name extension `.jsx`. 
+
+Some browsers will try to force a `.txt` or `.jsx.txt` file name extension.
 
 When run, this script will
 - generate a report in a human-readable text file using [Markdown](https://daringfireball.net/projects/markdown/) markup
@@ -28,7 +30,7 @@ https://indesignsecrets.com/how-to-install-scripts-in-indesign.php
 
 Part of the cleanup method is to use InDesign. 
 
-The script cannot really decide what is relevant and what not, but makes it easier to clean up and remove irrelevant styling. 
+The script cannot really decide what is relevant and what not, but it makes it easier to clean up and remove irrelevant styling. 
 
 You can delete a character style or paragraph style, and InDesign will ask you whether you want to replace it with another existing style. 
 
