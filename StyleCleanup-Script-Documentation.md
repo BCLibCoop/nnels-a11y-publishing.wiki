@@ -68,7 +68,7 @@ To cope with that problem, I've devised a technique where the script is configur
 
 ## Configuring The Attributes To Consider
 
-If you look in the release version of the `StyleCleanup.jsx` script, you'll find something like:
+If you look in the release version of the [`StyleCleanup.jsx`](/BCLibCoop/nnels-a11y-publishing/blob/master/ReleaseVersions/StyleCleanup.jsx) script, you'll find something like:
 
 ```
 var ATTRIBUTES_FOR_STYLE_COMPARISONS = {
