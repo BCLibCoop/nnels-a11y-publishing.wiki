@@ -1,14 +1,16 @@
 ## Downloading
 
-To download a release version, visit:
+To download a [release](/BCLibCoop/nnels-a11y-publishing/wiki/Creating-Release-Versions-Of-ExtendScript-Tools) version, visit:
 
 https://raw.githubusercontent.com/BCLibCoop/nnels-a11y-publishing/master/ReleaseVersions/StyleCleanup.jsx
 
 then save this window from your browser. 
 
-Make sure to use a file name extension '.jsx'. Some browsers will try to force a '.txt' or '.jsx.txt' file name extension.
+Make sure to use a file name extension `.jsx`. Some browsers will try to force a `.txt` or `.jsx.txt` file name extension.
 
-This script will generate a report in [Markdown](https://daringfireball.net/projects/markdown/) format, and will create some new paragraph and character styles. 
+When run, this script will
+- generate a report in [Markdown](https://daringfireball.net/projects/markdown/) format
+- create some new paragraph and character styles. 
 
 You will then need to use InDesign to either collapse or rename various styles prior to an export.
 
