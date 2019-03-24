@@ -2,7 +2,7 @@ To download a release version:
 
 https://raw.githubusercontent.com/BCLibCoop/nnels-a11y-publishing/master/ReleaseVersions/StyleCleanup.jsx
 
-then use 'Save As...' from your browser
+then save this window from your browser
 
 ## Collapsing Styles
 
