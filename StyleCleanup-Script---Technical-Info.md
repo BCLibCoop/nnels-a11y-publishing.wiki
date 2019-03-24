@@ -1,24 +1,20 @@
-# Creating a Release Version
+# Tidbits
 
-Release versions of the script are available from this repository.
+To generate a list of paragraph style attributes as seen in `CONFIG.jsx`, 
+I opened the sample test document, then ran the following script:
 
-When various scripts are updated or modified, the final step is to create a release version from the components.
+var s = app.activeDocument.stories.item(0);
+var p = s.paragraphs.item(0).appliedParagraphStyle;
+for (var a in p) {
+    $.writeln(a);
+}
 
-The scripts can  
-To make a release version of the StyleCleanup script, you need a Mac with the Apple Developer tools (https://developer.apple.com/xcode/) installed, and the command line tools too.
+I then sorted the attribute names, and set them all to 0 to start with
 
-## Modules
+For char styles: 
 
-The StyleCleanup.jsx script in the repository is built from a number of distinct modules.
-
-A module is a collection of JavaScript source code which provides a feature set.
-
-Modules are used to help code re-use and to help structure the code for readability. 
-
-The shared modules used by the StyleCleanup script will also be used by other scripts; it allows us to write a feature set once, and then use it in multiple scripts.
-
-The shared modules are stored in a subfolder called 'SharedCode'. 
-
-At the time of this writing, two shared modules are available: LOG and UTILS.
-
-
+var s = app.activeDocument.stories.item(0);
+var p = s.paragraphs.item(0).appliedCharacterStyle;
+for (var a in p) {
+    $.writeln(a);
+}
