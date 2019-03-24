@@ -2,5 +2,7 @@
 
 [Modules](/BCLibCoop/nnels-a11y-publishing/wiki/Modules)
 
+[Coding Style Guide](/BCLibCoop/nnels-a11y-publishing/wiki/Coding-Style-Guide)
+
 [Style Cleanup Script](/BCLibCoop/nnels-a11y-publishing/wiki/StyleCleanup-Script---Technical-Info)
 
