@@ -12,7 +12,7 @@ The shared modules are stored in a subfolder called `SharedCode`.
 
 At the time of this writing, two shared modules are available: `LOG` and `UTILS`.
 
-In a release version of the script, all modules will be combined into a single .jsx file.
+In a [release version](/BCLibCoop/nnels-a11y-publishing/wiki/Creating-Release-Versions-Of-ExtendScript-Tools) of the script, all modules will be combined into a single .jsx file.
 
 
  
