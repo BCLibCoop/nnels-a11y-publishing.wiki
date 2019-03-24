@@ -10,7 +10,7 @@ Shared modules allows us to write a feature set once, and then use it in multipl
 
 The shared modules are stored in a subfolder called `SharedCode`.
 
-At the time of this writing, two shared modules are available: `LOG` and `UTILS`.
+At the time of this writing, two shared modules are available: [`LOG`](/BCLibCoop/nnels-a11y-publishing/blob/master/SharedCode/LOG.jsx) and [`UTILS`](/BCLibCoop/nnels-a11y-publishing/blob/master/SharedCode/UTILS.jsx).
 
 In a [release version](/BCLibCoop/nnels-a11y-publishing/wiki/Creating-Release-Versions-Of-ExtendScript-Tools) of the script, all modules will be combined into a single .jsx file.
 
