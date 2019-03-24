@@ -2,7 +2,9 @@ To download a release version:
 
 https://raw.githubusercontent.com/BCLibCoop/nnels-a11y-publishing/master/ReleaseVersions/StyleCleanup.jsx
 
-then save this window from your browser
+then save this window from your browser. 
+
+Make sure to use a file name extension '.jsx'. Some browsers will try to force a '.txt' or '.jsx.txt' file name extension.
 
 ## Collapsing Styles
 
