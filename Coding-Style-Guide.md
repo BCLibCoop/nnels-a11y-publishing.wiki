@@ -47,7 +47,25 @@ This helps debugging by making the return value inspectable just before the func
 
 # Function Wrapper
 
-Nearly all functions are wrapped in an outer 'do{try{...}catch(err){...}}while(false);" construct.
+Nearly all functions are wrapped in a wrapper of the form:
+
+```
+do{
+  try{
+    ...
+    if (somethingBad) {
+      LOG...
+      break; // bail out
+    }
+  }
+  catch(err) {
+    ...
+  }
+}
+while(false);
+```
+
+construct.
 
 The outer do-while(false) is a non-loop: its only purpose is to enable the use of the 'break' statement as a 'bail out' for the function.
 
