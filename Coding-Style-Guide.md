@@ -1,6 +1,6 @@
 I try to adhere to a number of guidelines. 
 
-Priority#1 is readability. Efficiency is lower in priority. In practice, I've also found that by improving readability, efficiency tends to also improve.
+Priority#1 is source code readability. Efficiency is lower in priority. In practice, I've also found that by improving readability, efficiency tends to also improve.
 
 No doubt you'll find a number of cases where the code does not follow these guidelines. 
 
