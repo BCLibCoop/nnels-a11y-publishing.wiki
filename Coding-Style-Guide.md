@@ -90,7 +90,7 @@ if (! something else needs to be true) {
 ```
 The function is like a ladder, and the preconditions are the rungs. 
 
-Only if the flow can reach the bottom of the ladder without 'falling off' will the core functionality of the function be executed.
+Only if the flow can clambe down to the bottom of the ladder without 'falling off' will the core functionality of the function be executed.
 
 `do-while(false)` is very similar to `try-catch`, but it has a lower overhead and is a lot faster. So, if your function is about to report failure, you should preferably bail out by `break` rather than `throw`.
 
