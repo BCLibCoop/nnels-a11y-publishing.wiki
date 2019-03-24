@@ -9,7 +9,7 @@ then save this window from your browser.
 Make sure to use a file name extension `.jsx`. Some browsers will try to force a `.txt` or `.jsx.txt` file name extension.
 
 When run, this script will
-- generate a report in [Markdown](https://daringfireball.net/projects/markdown/) format
+- generate a report in a human-readable text file using [Markdown](https://daringfireball.net/projects/markdown/) markup
 - create some new paragraph and character styles. 
 
 You will then need to use InDesign to either collapse or rename various styles prior to an export.
