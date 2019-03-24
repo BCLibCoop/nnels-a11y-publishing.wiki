@@ -48,7 +48,7 @@ The appearance of the text will probably change somewhat, and the text will refl
 
 This is because the script will purposely ignore some more advanced InDesign features (e.g. tracking) when deciding whether two ranges of text have the same manual style override.
 
-For example, imagine the *InDesign creator* has applied *Italic* and also tightened the tracking on one range of body text, then applied Italic without touching the tracking on a different range of body text. 
+For example, imagine the *InDesign creator* has applied *Italic* and also tightened the tracking on one range of body text, then applied *Italic* without touching the tracking on a different range of body text. 
 
 When run by the *Ebook creator*, the script will use the same artificial style for both ranges of text, and one of the two ranges will take on a different tracking setting than it had before, and text will reflow a bit. 
 
