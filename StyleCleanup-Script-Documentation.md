@@ -10,6 +10,8 @@ Make sure to use a file name extension `.jsx`.
 
 Some browsers will try to force a `.txt` or `.jsx.txt` file name extension.
 
+Make sure to only run this script on _A COPY_ of the document. The script will make irreversible changes to the document. 
+
 When run, this script will
 - generate a report in a human-readable text file using [Markdown](https://daringfireball.net/projects/markdown/) markup
 - create some new paragraph and character styles. 
