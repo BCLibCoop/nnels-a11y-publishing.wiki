@@ -59,6 +59,7 @@ do{
     }
   }
   catch(err) {
+    LOG
     ...
   }
 }
