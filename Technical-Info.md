@@ -4,5 +4,5 @@
 
 [Coding Style Guide](/BCLibCoop/nnels-a11y-publishing/wiki/Coding-Style-Guide)
 
-[Style Cleanup Script](/BCLibCoop/nnels-a11y-publishing/wiki/StyleCleanup-Script---Technical-Info)
+[Style Cleanup Script Documentation](/BCLibCoop/nnels-a11y-publishing/wiki/StyleCleanup-Script-Documentation)
 
