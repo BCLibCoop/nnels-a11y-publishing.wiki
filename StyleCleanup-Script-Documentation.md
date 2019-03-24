@@ -14,11 +14,11 @@ When run, this script will
 
 You will then need to use InDesign to either collapse or rename various styles prior to an export.
 
-The report file will appear next to the InDesign file, but with an '.md' extension. 
+The report file will appear next to the InDesign file, but with an `.md` extension. 
 
-If the InDesign file is 'MyFile.indd', the report will be saved in 'MyFile.md'.
+If the InDesign file is `MyFile.indd`, the report will be saved in `MyFile.md`.
 
-If you happen to open an InDesign file created with an older version of InDesign, you will need to re-save the file first before running the script.
+If you happen to open an InDesign file created with an older version of InDesign than yours, you will need to re-save the file first before running the script. This will upgrade the old document to the your version of InDesign.
 
 More info about installing scripts:
 
