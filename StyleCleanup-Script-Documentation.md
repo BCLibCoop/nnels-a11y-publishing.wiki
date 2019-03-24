@@ -26,7 +26,7 @@ https://indesignsecrets.com/how-to-install-scripts-in-indesign.php
 
 ## Collapsing Styles
 
-Part of the approach is to use InDesign. 
+Part of the cleanup method is to use InDesign. 
 
 The script cannot really decide what is relevant and what not, but makes it easier to clean up and remove irrelevant styling. 
 
@@ -36,7 +36,7 @@ I call this operation 'collapsing' styles. If you have `Style1` and `Style2`, th
 
 ## Converting Manual Overrides
 
-The second part of the method is to create named styles for any manual overrides in the text.
+The second part of the cleanup method is to create named styles for any manual overrides in the text.
 
 In what follows: 
 - *InDesign creator* = person who made the InDesign file
