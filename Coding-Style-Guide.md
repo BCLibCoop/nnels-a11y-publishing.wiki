@@ -12,6 +12,8 @@ Split up the source code into modules.
 
 Each module uses a single global, with a short uppercase name. All functions and all global variables related to the module are attached to this single global.
 
+Examples: UTILS, LOG, STYC
+
 # Logging
 
 The source code uses extensive logging. The idea is to have sanity checks all over the place, and report any issues found by using `LOG.logError(...)` or `LOG.logWarning(...)`.
