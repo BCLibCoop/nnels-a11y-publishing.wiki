@@ -2,7 +2,7 @@
 
 To download a [release](/BCLibCoop/nnels-a11y-publishing/wiki/Creating-Release-Versions-Of-ExtendScript-Tools) version, click (you'll have to hit your browser 'back' button to return here):
 
-[StyleCleanup.jsx](/BCLibCoop/nnels-a11y-publishing/master/ReleaseVersions/StyleCleanup.jsx)
+[StyleCleanup.jsx](https://raw.githubusercontent.com/BCLibCoop/nnels-a11y-publishing/master/ReleaseVersions/StyleCleanup.jsx)
 
 then save this window from your browser.
 
