@@ -32,7 +32,9 @@ The script cannot really decide what is relevant and what not, but it makes it e
 
 You can delete a character style or paragraph style, and InDesign will ask you whether you want to replace it with another existing style. 
 
-I call this operation 'collapsing' styles. If you have `Style1` and `Style2`, then delete `Style2` replacing it with `Style1`, you've effectivelly collapsed the styles into just `Style1`.
+At the same time, you should also deselect the option *Preserve Formatting*, otherwise you'll be reverting the affected text style runs to a manual override.
+
+I call this operation 'collapsing' styles. If you have `Style1` and `Style2`, then delete `Style2` replacing it with `Style1` without preserving formatting, you've collapse the two styles into just `Style1`.
 
 ## Converting Manual Overrides
 
