@@ -1,14 +1,10 @@
 ## Downloading
 
-To download a [release](/BCLibCoop/nnels-a11y-publishing/wiki/Creating-Release-Versions-Of-ExtendScript-Tools) version, right-click the link below, and open in new window:
+To download a [release](/BCLibCoop/nnels-a11y-publishing/wiki/Creating-Release-Versions-Of-ExtendScript-Tools) version, right-click the link below, and save or open in new window:
 
 [StyleCleanup.jsx](https://raw.githubusercontent.com/BCLibCoop/nnels-a11y-publishing/master/ReleaseVersions/StyleCleanup.jsx)
 
-then save this window from your browser.
-
-Make sure to use a file name extension `.jsx`. 
-
-Some browsers will try to force a `.txt` or `.jsx.txt` file name extension.
+If you opened in a new window, you'll have to save the window from your browser. Make sure to use a file name extension `.jsx`. Some browsers will try to force a `.txt` or `.jsx.txt` file name extension.
 
 Make sure to only run this script on **A COPY** of an original document. The script will make irreversible changes to the document. 
 
