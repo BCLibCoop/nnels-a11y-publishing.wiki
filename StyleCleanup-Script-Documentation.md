@@ -34,6 +34,12 @@ You can delete a character style or paragraph style, and InDesign will ask you w
 
 I call this operation 'collapsing' styles. If you have `Style1` and `Style2`, then delete `Style2` replacing it with `Style1`, you've effectivelly collapsed the styles into just `Style1`.
 
+When collapsing character styles, you should avoid collapsing with `None`. 
+
+Collapsing with `None` will remove the style, but the associated styling on affected text style ranges will be retained, which effectively reverts us back to having a manual overrides. 
+
+Instead, create a dummy character style (e.g. `Default` or `Nothin'doing`), then collapse with that. Such collapse will remove the styling from the text rather than reverting it to a manual override.
+
 ## Converting Manual Overrides
 
 The second part of the cleanup method is to create named styles for any manual overrides in the text.
