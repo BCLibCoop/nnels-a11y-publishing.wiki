@@ -18,7 +18,7 @@ The report file will appear next to the InDesign file, but with an `.md` extensi
 
 If the InDesign file is `MyFile.indd`, the report will be saved in `MyFile.md`.
 
-*IMPORTANT* If you happen to open an InDesign file created with an older version of InDesign than yours, you *MUST* re-save the InDesign file first before running the script. This will upgrade the old document to the your version of InDesign.
+**IMPORTANT** If you happen to open an InDesign file created with an older version of InDesign than yours, you **MUST** re-save the InDesign file first before running the script. This will upgrade the old document to the your version of InDesign.
 
 More info about installing scripts:
 
