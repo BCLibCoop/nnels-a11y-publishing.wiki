@@ -6,3 +6,4 @@
 
 [Style Cleanup Script Documentation](/BCLibCoop/nnels-a11y-publishing/wiki/StyleCleanup-Script-Documentation)
 
+[DropToScript Documentation](/BCLibCoop/nnels-a11y-publishing/wiki/DropToScript-Documentation)
