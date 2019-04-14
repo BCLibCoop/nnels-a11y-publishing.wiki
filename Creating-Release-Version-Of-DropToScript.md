@@ -20,11 +20,24 @@ Because DropToScript has so little functionality, you'll rarely need to rebuild 
 
 Instead, you should try to use the ready-built version available in this repo. There are versions for Mac, Windows and Linux.
 
+# Code Certificates
+
+You need your own code signing certificate obtained from Apple and from a Windows-recognized code-signing authority.
+
+To sign the Windows executable from the Mac you also need to install osslsigncode.
+
+The easiest is to use MacPorts, and then use that to install osslsigncode
+
+https://www.macports.org
+
+Once MacPorts is installed:
+```
+port install osslsigncode
+```
+
 # How to build?
 
 To create a release version of DropToScript, you need a recent version of Xojo installed on a Macintosh.
-
-You also need your own code signing certificate obtained from Apple and from a Windows-recognized code-signing authority.
 
 I am currently using Xojo 2019r1.
 
@@ -42,7 +55,7 @@ Step 4: Adjust the ReadMe.txt in the distdocs folder
 
 Step 5: Adjust the makerelease.command script so it has all your code signing details in it. The default script has mine (Kris Coppieters/Rorohiko) and you won't have the necessary certificates to use my key. You need to get your own code signing certificates.
 
-Step 6: Double-click 'makerelease.command'. 
+Step 6: Start a command line session and run 'makerelease.command'. It takes a single parameter: the code signing password for the Windows code signing certificate.
 
 You should now have an up-to-date version DropToScript.n.n.n.zip appear in the top-level 'ReleaseVersions' folder.
 
