@@ -42,3 +42,21 @@ On Windows, you will need to download one or other version of PHP, install it, a
 
 There are many ways to achieve this; below the steps I used on Windows 10 to install the app.
 
+Visit the PHP download site:
+
+https://www.php.net/downloads.php
+
+Pick a recent version (e.g. I picked PHP 7.3.4), then click 'Windows Downloads'. At the time of this writing it looked like this:
+
+![PHP Sample Downloads Page](images/phpdownloads.png)
+
+As far as I know any of the versions will work; I picked the 64-bit thread safe version.
+
+Download the Zip, and decompress it. At the time of this writing it looked like this:
+
+![PHP Sample Downloads Page](images/zipclick.png)
+
+
+
+
+
