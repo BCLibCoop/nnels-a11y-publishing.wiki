@@ -72,7 +72,7 @@ On a Mac, the PHP program is automatically installed - the DropToScript app does
 
 However, after downloading the app cannot yet function: it is not permitted to access the 'DropScripts' folder by the Mac OS.
 
-To allow the app to the DropScripts folder we need to double-click the initialSetupConfigApp.command file which lives beside the app. 
+To allow the app to the DropScripts folder we need to double-click the `initialSetupConfigApp.command` file which lives beside the app. 
 
 This only needs to be done immediately after downloading.
 
