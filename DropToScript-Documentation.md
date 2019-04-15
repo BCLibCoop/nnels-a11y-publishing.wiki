@@ -4,13 +4,13 @@ You can download the DropToScript app, bundled with any available DropScripts fr
 
 https://github.com/BCLibCoop/nnels-a11y-publishing/tree/master/ReleaseVersions
 
-Click the latest DropToScript.n.n.n_n.n.n.zip in the list. 
+Click the latest DropToScript.a.a.a_s.s.s.zip in the list. 
 
-As you can see there are two version numbers in the .zip file name. 
+As you can see there are two version numbers, which I am representing them by a.a.a and s.s.s, in the .zip file name. 
 
-The first version number is the version number of the DropToScript app.
+The a.a.a version number is the version number of the DropToScript app.
 
-The second version number is the version number for the DropScripts command line scripts that are included with the app in the same .zip file
+The s.s.s version number is the version number for the DropScripts command line scripts that are included with the app in the same .zip file
 
 ![DropToScript in Git Web UI](images/droptoscript_on_git.png)
 
