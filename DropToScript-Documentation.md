@@ -38,6 +38,10 @@ Example on a Mac:
 
 You will then be able to drag/drop any files you want to process with one of the DropScripts onto this alias or shortcut icon.
 
+On some older versions of Windows, you will find the app does not work because of a missing Windows redistributable.
+
+If that is the case, download and install the file ReleaseVersions/vc_redist.x86.exe 
+
 # Configuring
 
 The DropToScript app needs to have access to a PHP program installed on your computer.
@@ -85,7 +89,26 @@ C:\Users\Kris Coppieters\Documents\php-7.3.4-Win32-VC15-x64\php.exe
 
 ### Configuring the app
 
-Double-click the DropToScript app icon (or the shortcut you might have created)
+Double-click the DropToScript app icon (or the shortcut you might have created).
+
+Some versions of Windows will bring up a warning dialog. Allow the app to run. 
+
+On Windows 10, you need to click 'Info'.
+
+![Windows First Run Issue](images/UnhappyWindows.png)
+
+Then click 'Run Anyway'.
+
+![Windows Allow it to Run](images/allow.png)
+
+You now need to point out where the php.exe is located.
+
+Click the small left-pointing arrow on the 'php line:
+
+![Set Up PHP](images/selectphp.png)
+
+
+
 
 
 
