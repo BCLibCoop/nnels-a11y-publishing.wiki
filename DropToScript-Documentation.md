@@ -56,6 +56,20 @@ Download the Zip, and decompress it. At the time of this writing it looked like 
 
 ![Click the Zip Link](images/zipclick.png)
 
+Unzip the downloaded archive, and move the whole unzipped folder to a convenient location. 
+
+I moved it into the 'Documents' directory.
+
+![Click the Zip Link](images/extracttodocuments.png)
+
+I now have php.exe on my computer. 
+
+![Click the Zip Link](images/phpindir.png)
+
+In my case, the full path is 
+```
+C:\Users\Kris Coppieters\Documents\php-7.3.4-Win32-VC15-x64\php.exe
+```
 
 
 
