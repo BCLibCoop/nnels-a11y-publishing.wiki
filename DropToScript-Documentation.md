@@ -1,6 +1,6 @@
 # Using the app
 
-After you have installed the app, using it is simple.
+After you have installed the app (see further), using it is simple.
 
 Select one or more files to be processed in the Finder or Explorer. These will most probably be HTML or XHTML files.
 
