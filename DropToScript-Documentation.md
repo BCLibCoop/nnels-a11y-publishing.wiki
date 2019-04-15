@@ -93,7 +93,7 @@ Double-click the DropToScript app icon (or the shortcut you might have created).
 
 Some versions of Windows will bring up a warning dialog. Allow the app to run. 
 
-On Windows 10, you need to click 'Info'.
+On Windows 10, you need to click 'More Info'.
 
 ![Windows First Run Issue](images/UnhappyWindows.png)
 
