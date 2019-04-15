@@ -1,3 +1,19 @@
+# Using the app
+
+After you have installed the app, using it is simple.
+
+Select one or more files to be processed in the Finder or Explorer. These will most probably be HTML or XHTML files.
+
+Drag them onto the app icon or an alias/shortcut thereof.
+
+By default, if you have more than one DropScript in the DropScripts folder, the app will show a dialog with a popup menu where you can select the operation you want to be performed.
+
+If you need to process many files with the same DropScript, you can avoid this dialog.
+
+To pre-select a particular DropScript, you need to double-click the DropToScript app icon. This brings up a configuration screen where you can pre-select a DropScript.
+
+After you do that, any dropped files will be processed with the pre-selected DropScript, without any dialogs appearing.
+
 # Installing
 
 You can download the DropToScript app, bundled with any available DropScripts from here:
@@ -107,17 +123,6 @@ Click the small left-pointing arrow on the 'php line:
 
 ![Set Up PHP](images/selectphp.png)
 
-# Using the app
-
-Select one or more files to be processed (these will most probably be HTML or XHTML files).
-
-Drag them onto the app icon or an alias/shortcut thereof.
-
-By default, if you have more than one DropScript in the DropScripts folder the app will show a popup menu where you can select the action to be performed.
-
-You can also double-click the DropToScript app icon to bring up a configuration screen where you can pre-select a DropScript.
-
-When you do that, the dropped files will be processed without any dialogs appearing.
 
 
 
