@@ -72,7 +72,13 @@ On a Mac, the PHP program is automatically installed - the DropToScript app does
 
 However, after downloading the app cannot yet function: it is not permitted to access the 'DropScripts' folder by the Mac OS.
 
-To allow the app to the DropScripts folder we need to double-click the `initialSetupConfigApp.command` file which lives beside the app. 
+To allow the app to the DropScripts folder we need to right-click the `initialSetupConfigApp.command` file which lives beside the app. 
+
+In the contextual menu, select 'Open'
+
+A dialog should appear. Click the 'Open' button.
+
+![De-quarantine Mac App](images/dequarantine.png)
 
 This only needs to be done immediately after downloading.
 
