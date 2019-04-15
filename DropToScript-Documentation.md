@@ -4,7 +4,13 @@ You can download the DropToScript app, bundled with any available DropScripts fr
 
 https://github.com/BCLibCoop/nnels-a11y-publishing/tree/master/ReleaseVersions
 
-Click the latest DropToScript.n.n.n.zip in the list. 
+Click the latest DropToScript.n.n.n_n.n.n.zip in the list. 
+
+As you can see there are two version numbers in the .zip file name. 
+
+The first version number is the version number of the DropToScript app.
+
+The second version number is the version number for the DropScripts command line scripts that are included with the app in the same .zip file
 
 ![DropToScript in Git Web UI](images/droptoscript_on_git.png)
 
@@ -36,7 +42,13 @@ You will then be able to drag/drop any files you want to process with one of the
 
 The DropToScript app needs to have access to a PHP program installed on your computer.
 
+## Mac and Linux
+
 On Mac and Linux, this PHP program is automatically installed - the DropToScript app does not need to be reconfigured
+
+## Windows
+
+### Downloading PHP
 
 On Windows, you will need to download one or other version of PHP, install it, and then configure the DropToScript app so it knows where to find the PHP program.
 
@@ -71,6 +83,9 @@ In my case, the full path is
 C:\Users\Kris Coppieters\Documents\php-7.3.4-Win32-VC15-x64\php.exe
 ```
 
+### Configuring the app
+
+Double-click the DropToScript app icon (or the shortcut you might have created)
 
 
 
