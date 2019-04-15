@@ -54,7 +54,7 @@ As far as I know any of the versions will work; I picked the 64-bit thread safe 
 
 Download the Zip, and decompress it. At the time of this writing it looked like this:
 
-![PHP Sample Downloads Page](images/zipclick.png)
+![Click the Zip Link](images/zipclick.png)
 
 
 
