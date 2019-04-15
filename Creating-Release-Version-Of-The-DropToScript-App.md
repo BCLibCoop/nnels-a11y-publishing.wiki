@@ -49,6 +49,8 @@ Step 1: Open the main project file DropToScript.xojo_project with Xojo.
 
 Step 2: Adjust the version number of the app in the Build Settings - Shared section in the left-hand side bar.
 
+Make sure to save the Xojo project before proceeding.
+
 Step 3: Build the project. Three versions should be built into a subfolder 'Builds - DropToScript.xojo_project'
 
 Step 4: Adjust the ReadMe.txt in the distdocs folder
