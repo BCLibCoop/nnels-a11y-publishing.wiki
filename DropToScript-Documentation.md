@@ -62,9 +62,19 @@ If that is the case, download and install the file ReleaseVersions/vc_redist.x86
 
 The DropToScript app needs to have access to a PHP program installed on your computer.
 
-## Mac and Linux
+## Linux
 
-On Mac and Linux, this PHP program is automatically installed - the DropToScript app does not need to be reconfigured
+On Linux, the PHP program is automatically installed - the DropToScript app does not need to be reconfigured
+
+## Mac
+
+On a Mac, the PHP program is automatically installed - the DropToScript app does not need to be reconfigured.
+
+However, after downloading the app cannot yet function: it is not permitted to access the 'DropScripts' folder by the Mac OS.
+
+To allow the app to the DropScripts folder we need to double-click the initialSetupConfigApp.command file which lives beside the app. 
+
+This only needs to be done immediately after downloading.
 
 ## Windows
 
