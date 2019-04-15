@@ -55,7 +55,7 @@ Step 4: Adjust the ReadMe.txt in the distdocs folder
 
 Step 5: Adjust the makerelease.command script so it has all your code signing details in it. The default script has mine (Kris Coppieters/Rorohiko) and you won't have the necessary certificates to use my key. You need to get your own code signing certificates.
 
-Step 6: Start a command line session and run 'makerelease.command'. It takes a single parameter: the code signing password for the Windows code signing certificate.
+Step 6: Double-click 'makerelease.command'. You'll need to enter the code signing password for the Windows code signing certificate.
 
 You should now have an up-to-date version DropToScript.n.n.n.zip appear in the top-level 'ReleaseVersions' folder.
 
