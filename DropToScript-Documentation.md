@@ -1,3 +1,5 @@
+# Installing
+
 You can download the DropToScript app, bundled with any available DropScripts from here:
 
 https://github.com/BCLibCoop/nnels-a11y-publishing/tree/master/ReleaseVersions
@@ -21,4 +23,22 @@ Always make sure to move the _whole DropToScript folder_.
 The app will not work unless the executable file (i.e. the .app, .exe or Linux executable) stays together with the associated subfolders (`DropScripts`, `DropToScript Libs`...).
 
 ![DropToScript Unzipped Archive](images/unzippedDropToScript.png)
+
+Once you have moved the correct DropToScript folder to a convenient spot, you can create an alias (Mac) or shortcut (Windows) or symbolic link (Linux) to the application icon inside the folder, and put it on your desktop.
+
+Example on a Mac:
+
+![DropToScript Alias On Mac](images/droptoscriptalias.png)
+
+You will then be able to drag/drop any files you want to process with one of the DropScripts onto this alias or shortcut icon.
+
+# Configuring
+
+The DropToScript app needs to have access to a PHP program installed on your computer.
+
+On Mac and Linux, this PHP program is automatically installed - the DropToScript app does not need to be reconfigured
+
+On Windows, you will need to download one or other version of PHP, install it, and then configure the DropToScript app so it knows where to find the PHP program.
+
+There are many ways to achieve this; below the steps I used on Windows 10 to install the app.
 
