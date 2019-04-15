@@ -1,8 +1,8 @@
 [Creating Release Versions of ExtendScript Tools](/BCLibCoop/nnels-a11y-publishing/wiki/Creating-Release-Versions-Of-ExtendScript-Tools)
 
-[Creating Release Version of The DropScripts](https://github.com/BCLibCoop/nnels-a11y-publishing/wiki/Creating-Release-Version-Of-The-DropScripts)
+[Creating Release Version of the DropScripts](https://github.com/BCLibCoop/nnels-a11y-publishing/wiki/Creating-Release-Version-Of-The-DropScripts)
 
-[Creating Release Version of The DropToScript App](https://github.com/BCLibCoop/nnels-a11y-publishing/wiki/Creating-Release-Version-Of-The-DropToScript-App)
+[Creating Release Version of the DropToScript App](https://github.com/BCLibCoop/nnels-a11y-publishing/wiki/Creating-Release-Version-Of-The-DropToScript-App)
 
 [Modules](/BCLibCoop/nnels-a11y-publishing/wiki/Modules)
 
