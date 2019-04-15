@@ -2,7 +2,7 @@ The DropScripts are a collection of useful scripts which are available below the
 
 Each of these scripts is a command-line script which can perform a certain task on a certain file.
 
-They are meant to be bundled with the DropToScript app, so they can be used in a Drag$amp;Drop fashion.
+They are meant to be bundled with the DropToScript app, so they can be used in a Drag&amp;Drop fashion.
 
 In order to collect all available DropScripts and bundle them into the DropToScripts.n.n.n.zip archive in the ReleaseVersions folder, you need to double-click
 ```
