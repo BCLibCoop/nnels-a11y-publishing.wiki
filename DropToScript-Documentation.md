@@ -97,7 +97,7 @@ On Windows 10, you need to click 'More Info'.
 
 ![Windows First Run Issue](images/UnhappyWindows.png)
 
-Then click 'Run Anyway'.
+Then click 'Run anyway'.
 
 ![Windows Allow it to Run](images/allow.png)
 
@@ -107,6 +107,17 @@ Click the small left-pointing arrow on the 'php line:
 
 ![Set Up PHP](images/selectphp.png)
 
+# Using the app
+
+Select one or more files to be processed (these will most probably be HTML or XHTML files).
+
+Drag them onto the app icon or an alias/shortcut thereof.
+
+By default, if you have more than one DropScript in the DropScripts folder the app will show a popup menu where you can select the action to be performed.
+
+You can also double-click the DropToScript app icon to bring up a configuration screen where you can pre-select a DropScript.
+
+When you do that, the dropped files will be processed without any dialogs appearing.
 
 
 
