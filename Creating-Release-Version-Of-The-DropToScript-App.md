@@ -1,6 +1,6 @@
 # Environment
 
-The source code for DropToScript is available in this report. It is written in Xojo.
+The source code for DropToScript is available in this project. It is written in Xojo.
 
 # What does it do?
 
@@ -14,17 +14,17 @@ These command-line scripts all work perfectly fine without DropToScript, but the
 
 DropToScript allows you to drop a bunch of files onto a program icon, and it will then proceed to process all of these files through one of the command-line scripts provided.
 
-# Do you need to rebuild? 
+# Do you need to rebuild the Xojo project? 
 
-Because DropToScript has so little functionality, you'll rarely need to rebuild a new version.
+Because DropToScript has so little functionality, you'll rarely, if ever, need to rebuild a new version from the Xojo source code.
 
-Instead, you should try to use the ready-built version available in this repo. There are versions for Mac, Windows and Linux.
+Instead, you use the ready-built version available in this repo. There are versions for Mac, Windows and Linux.
 
 # Code Certificates
 
-You need your own code signing certificate obtained from Apple and from a Windows-recognized code-signing authority.
+To build a release version from source code, you will need your own code signing certificates obtained from Apple and from a Windows-recognized code-signing authority.
 
-To sign the Windows executable from the Mac you also need to install osslsigncode.
+To sign the Windows executable from the Mac, you also need to install osslsigncode.
 
 The easiest is to use MacPorts, and then use that to install osslsigncode
 
@@ -37,7 +37,7 @@ port install osslsigncode
 
 # How to build?
 
-To create a release version of DropToScript, you need a recent version of Xojo installed on a Macintosh.
+To create a release version of the DropToScript app, you need a recent version of Xojo installed on a Macintosh.
 
 I am currently using Xojo 2019r1.
 
@@ -55,7 +55,7 @@ Step 4: Adjust the ReadMe.txt in the distdocs folder
 
 Step 5: Adjust the makerelease.command script so it has all your code signing details in it. The default script has mine (Kris Coppieters/Rorohiko) and you won't have the necessary certificates to use my key. You need to get your own code signing certificates.
 
-Step 6: Double-click 'makerelease.command'. You'll need to enter the code signing password for the Windows code signing certificate.
+Step 6: Double-click 'makerelease.command'. You'll need to enter the code signing password for the Windows code signing certificate. This makerelease.command calls onto a script under the 'DropScripts' folder to automatically collect the available command-line scripts into the final .zip file
 
 You should now have an up-to-date version DropToScript.n.n.n.zip appear in the top-level 'ReleaseVersions' folder.
 
