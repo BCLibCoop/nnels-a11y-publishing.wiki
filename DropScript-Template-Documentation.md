@@ -72,5 +72,14 @@ Config files can also be retrieved from the parent folder of the file being proc
 
 This is to allow project-specific settings. This way, a user could set up the script one way, and then override those settings for just one particular EPUB. 
 
-![Script Settings](images/scriptsettings.php)
+![Script Settings](images/scriptsettings.png)
 
+When one of the EPUB files (e.g. `WaterlooExpress_int-1.xhtml`) from the above screenshot is processed with the `MyNewScript.php` script, it will prioritize the leftmost settings file. 
+
+There is a hierarchy for resolving settings: the DropScriptTemplate.php contains some settings 'baked in'.
+
+These settings are then augmented or overridden by the settings next to the .php file
+
+These settings, in turn, are then augmented or overridden by the settings file in the EPUB project.
+
+The project-specific settings file need not contain all possible settings. It only needs to specify what is different from the global or baked-in settings.
