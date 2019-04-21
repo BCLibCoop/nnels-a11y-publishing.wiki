@@ -2,6 +2,8 @@
 
 [DropToScript Documentation](/BCLibCoop/nnels-a11y-publishing/wiki/DropToScript-Documentation)
 
+[DropScriptTemplate Documentation](/BCLibCoop/nnels-a11y-publishing/wiki/DropScript-Template-Documentation)
+
 [Creating Release Versions of ExtendScript Tools](/BCLibCoop/nnels-a11y-publishing/wiki/Creating-Release-Versions-Of-ExtendScript-Tools)
 
 [Creating Release Version of the DropScripts](https://github.com/BCLibCoop/nnels-a11y-publishing/wiki/Creating-Release-Version-Of-The-DropScripts)
