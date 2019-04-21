@@ -23,7 +23,7 @@ https://github.com/BCLibCoop/nnels-a11y-publishing/tree/master/DropScripts/DropS
 
 It contains some ready-made infrastructure for useful features.
 
-## Basic structure
+## Basic Structure
 
 Any DropScript based on this template has two areas: a common area which is shared between all scripts derived from this template, and a custom area where the actual 'meat' of the script is located.
 
@@ -40,7 +40,7 @@ To create a new DropScript, make a copy of the DropScriptTemplate directory.
 
 Rename the directory and the files in it. E.g. if I want to create a new script 'MyNewScript' I'd set things up as follows:
 
-
+!![Folder Structure](images/makenewscript.png)
 
 You'll store it in a folder below the 
 ## Config files
