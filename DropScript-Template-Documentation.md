@@ -1,0 +1,48 @@
+The 'DropToScript' drag-and-drop app will work with many kinds of scripts.
+
+The main requirement is that they need to be command-line scripts which take a single parameter, the path to the file to be processed.
+
+For example, if the file to be processed is "/my/file/test.html" and the command line script is located at "/Users/kris/Desktop/sampleScript.php" then the following command line should process the file and replace it with a new file:
+```
+/Users/kris/Desktop/sampleScript.php /my/file/test.html
+```
+
+After this, the test.html file should have been updated with whatever changes are performed by sampleScript.php
+
+DropToScript is not limited to just php scripts. It can handle all kinds of scripts: command-line scripts, PHP scripts, Python scripts, Node.js scripts or any other kind of script. 
+
+# DropScript Template
+
+To make developing these scripts easier, I've made a 'template' PHP script.
+
+It should be fairly easy to make a similar template for Python or JavaScript, but PHP works just fine, so I only did one.
+
+The template is located at 
+
+https://github.com/BCLibCoop/nnels-a11y-publishing/tree/master/DropScripts/DropScriptTemplate
+
+It contains some ready-made infrastructure for useful features.
+
+## Basic structure
+
+Any DropScript based on this template has two areas: a common area which is shared between all scripts derived from this template, and a custom area where the actual 'meat' of the script is located.
+
+If you open up DropScriptTemplate.php, you should see a line
+```
+// -- AUTO-GENERATED CODE BELOW. DO NOT EDIT BELOW
+```
+
+Anything above that line os the custom area.
+
+Anything including or below that line is the common area.
+
+To create a new DropScript, make a copy of the DropScriptTemplate directory.
+
+Rename the directory and the files in it. E.g. if I want to create a new script 'MyNewScript' I'd set things up as follows:
+
+
+
+You'll store it in a folder below the 
+## Config files
+
+The template 
