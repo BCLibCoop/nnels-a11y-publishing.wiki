@@ -31,7 +31,6 @@ If you open up DropScriptTemplate.php, you should see a line
 ```
 // -- AUTO-GENERATED CODE BELOW. DO NOT EDIT BELOW
 ```
-
 Anything above that line os the custom area.
 
 Anything including or below that line is the common area.
@@ -40,9 +39,21 @@ To create a new DropScript, make a copy of the DropScriptTemplate directory.
 
 Rename the directory and the files in it. E.g. if I want to create a new script 'MyNewScript' I'd set things up as follows:
 
-!![Folder Structure](images/makenewscript.png)
+![Folder Structure](images/makenewscript.png)
 
-You'll store it in a folder below the 
+Now you will open up the new files and modify them as desired. Do not make any changes below the line
+```
+// -- AUTO-GENERATED CODE BELOW. DO NOT EDIT BELOW
+```
+
+There is an automated release script in the DropScripts folder, `makerelease.command`.
+
+When double-clicked on a properly installed Mac, this script will automatically update _all_ DropScripts and refresh the common area of all the scripts with a copy of the 'master' from the DropScriptTemplate.
+
+It will then create a new release of the DropToScript...zip file in the Releases folder, and your new script will automatically be included. 
+
+Make sure to increase the script version number in `DropScripts/version.txt` prior to running `makerelease.command`.
+
 ## Config files
 
 The template 
