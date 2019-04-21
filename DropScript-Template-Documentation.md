@@ -27,13 +27,13 @@ It contains some ready-made infrastructure for useful features.
 
 Any DropScript based on this template has two areas: a common area which is shared between all scripts derived from this template, and a custom area where the actual 'meat' of the script is located.
 
-If you open up DropScriptTemplate.php, you should see a line
+If you open up DropScriptTemplate.php in a text editor, you should see a line
 ```
 // -- AUTO-GENERATED CODE BELOW. DO NOT EDIT BELOW
 ```
-Anything above that line os the custom area.
+Anything above that line is the custom area.
 
-Anything including or below that line is the common area.
+Anything including or below that line is the common area. 
 
 To create a new DropScript, make a copy of the DropScriptTemplate directory.
 
@@ -54,6 +54,23 @@ It will then create a new release of the DropToScript...zip file in the Releases
 
 Make sure to increase the script version number in `DropScripts/version.txt` prior to running `makerelease.command`.
 
+To make changes in the common area, you should always make them in the `DropScriptTemplate.php`, then re-run `makerelease.command`. Do not change the common area in any other DropScript, as it will be overwritten on the next run of `makerelease.command`.
+
 ## Config files
 
-The template 
+The template contains functionality for configuration files.
+
+Configuration files are JSON-based text files which can contain any settings your script might want to use.
+
+Some settings are already defined by the template. You can then add script-specific settings as desired.
+
+Config files are retrieved from two locations. First of all, you can store a config file 'beside' the script PHP file, as shown in the template. Look at the earlier screenshot: you should see MyNewScript.config.txt
+
+This is the 'normal' config file where a user of the script will set up their desired configuration options. They define the overall, global settings to use.
+
+Config files can also be retrieved from the parent folder of the file being processed. 
+
+This is to allow project-specific settings. This way, a user could set up the script one way, and then override those settings for just one particular EPUB. 
+
+![Script Settings](images/scriptsettings.php)
+
