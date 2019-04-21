@@ -83,3 +83,19 @@ These settings are then augmented or overridden by the settings next to the .php
 These settings, in turn, are then augmented or overridden by the settings file in the EPUB project.
 
 The project-specific settings file need not contain all possible settings. It only needs to specify what is different from the global or baked-in settings.
+
+## Default Settings
+
+The default settings that are baked in are:
+```
+{
+  "acceptFileNameExtensions": [ "html", "htm", "xhtml", "xht" ],
+  "backupFileNameExtension": "old",
+  "maxBackupCount": 5,
+  "logLevel": 0,
+  "logEntryExit": 0,
+  "logToFile": 0,
+  "logToConsole": 1,
+  "ignoreDOMParserErrors": 1
+}
+```
