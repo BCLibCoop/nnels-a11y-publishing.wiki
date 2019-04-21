@@ -99,3 +99,38 @@ The default settings that are baked in are:
   "ignoreDOMParserErrors": 1
 }
 ```
+
+## Logging
+
+The `DropScriptTemplate.php` contains logging infrastructure. 
+
+The idea is that anytime anything fails or causes something unexpected, a `log...` function should be called.
+
+Also, most common functions have calls to `logEntry` and `logExit`.
+
+By changing the config file to have a `"logEntryExit": 1` setting this feature is turned on.
+
+At the same time, you also need to set `"logLevel": 3` (LOG_NOTE) - otherwise the entry/exit logging will be suppressed.
+
+This is useful for diagnosing issues.
+
+## Diagnosing issues
+
+When something does not work as expected, you'd first edit the config file and set the logLevel to 2 or higher, and then you'd use the script from the command line (to make it easier to read the logging information). 
+
+Try to avoid diagnostics with using the DropToScript wrapper: it is hard to read the logging info.
+
+It is OK to add a `logLevel` and `logEntryExit` entry to a project-specific settings file.
+
+## Command-line Use
+
+The DropScriptTemplate.php starts with:
+
+```
+#!/usr/bin/php
+<?php
+...
+```
+and it is set to be an executable script.
+
+That means that any PHP scripts derived from this template can be used as command-line tools on Mac and Linux: no need to prefix the script with `/usr/bin/php ` to run it.
