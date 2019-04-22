@@ -62,7 +62,13 @@ The template contains functionality for configuration files.
 
 Configuration files are JSON-based text files which can contain any settings your script might want to use.
 
-Some settings are already defined by the template. You can then add script-specific settings as desired.
+Setting names in these files are case-sensitive. 
+
+The config files are not space-sensitive. In the sample files I've moved every setting to a separate line for readability, but the key character is the comma which is used to separate multiple settings.
+
+Some settings are pre-defined by the DropScriptTemplate.php. 
+
+You can override predefined settings, or add new, script-specific settings as desired.
 
 Config files are retrieved from two locations. First of all, you can store a config file 'beside' the script PHP file, as shown in the template. Look at the earlier screenshot: you should see MyNewScript.config.txt
 
@@ -107,9 +113,11 @@ It is normal for you to drag/drop a file, and see no backup file is made. This h
 
 The file name extension to use for backup files is defined by a setting in the config file. 
 
-By default the file name extension is "old". 
+By default the file name extension is `old`. 
 
-If you add the "backupFileNameExtension" setting to your config file you can override this and pick a different file name extension.
+If you add the `"backupFileNameExtension"` setting to your config file you can override this and pick a different file name extension. 
+
+Make sure to include commas between the different settings in the config file.
 
 Example: you could change the AutoTitle.config.txt file to look as follows:
 ```
@@ -119,13 +127,15 @@ Example: you could change the AutoTitle.config.txt file to look as follows:
 	"backupFileNameExtension": "autotitle.xhtml"
 }
 ```
-and from then on, the backup files processed with the AutoTitle DropScript would get file name extension ".autotitle.xhtml".
+and from then on, the backup files processed with the AutoTitle DropScript would get file name extension `autotitle.xhtml`
 
-By default, up to 5 backup files will be retained for any processed file. You can change this by modifying the "maxBackupCount" config setting.
+By default, up to 5 backup files will be retained for any processed file. 
 
-If maxBackupCount is 0, no backups are made.
+You can change this by modifying the `maxBackupCount` config setting.
 
-If maxBackupCount is greater than zero the backups will be
+If `maxBackupCount` is 0, no backups are made.
+
+If `maxBackupCount` is greater than zero the backups will be
 ```
     SomeFile.xhtml ->
         SomeFile.xhtml.old
