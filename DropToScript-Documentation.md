@@ -92,6 +92,10 @@ https://github.com/BCLibCoop/nnels-a11y-publishing/wiki/Installing-PHP-on-Window
 
 ### Configuring the app
 
+Downloadable video:
+
+https://app.box.com/s/8nobrjxxmewstbkomii3mpf40pghst99
+
 This needs to happen every time you update the DropToScript app on your computer.
 
 After unzipping, double-click the DropToScript app icon (or the shortcut you might have created).
