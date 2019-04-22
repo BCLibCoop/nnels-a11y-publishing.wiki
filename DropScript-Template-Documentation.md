@@ -99,28 +99,47 @@ The default settings that are baked in are:
   "ignoreDOMParserErrors": 1
 }
 ```
+## Backup Of Dropped Files
 
-## Logging
+By default, when a file is processed by a script based on this DropScriptTemplate.php, one or more backups will be retained.
 
-The `DropScriptTemplate.php` contains logging infrastructure. 
+It is normal for you to drag/drop a file, and see no backup file is made. This happens when the file does not need any processing - e.g. you use AutoTitle on a file that already has a title. The file is not changed, and hence, no backup is made.
 
-The idea is that anytime anything fails or causes something unexpected, a `log...` function should be called.
+The file name extension to use for backup files is defined by a setting in the config file. 
 
-Also, most common functions have calls to `logEntry` and `logExit`.
+By default the file name extension is "old". 
 
-By changing the config file to have a `"logEntryExit": 1` setting this feature is turned on.
+If you add the "backupFileNameExtension" setting to your config file you can override this and pick a different file name extension.
 
-At the same time, you also need to set `"logLevel": 3` (LOG_NOTE) - otherwise the entry/exit logging will be suppressed.
+Example: you could change the AutoTitle.config.txt file to look as follows:
+```
+{
+	"forcedReplaceTitle": 0,
+	"keepTitleSubtags":   0,
+	"backupFileNameExtension": "autotitle.xhtml"
+}
+```
+and from then on, the backup files processed with the AutoTitle DropScript would get file name extension ".autotitle.xhtml".
 
-This is useful for diagnosing issues.
+By default, up to 5 backup files will be retained for any processed file. You can change this by modifying the "maxBackupCount" config setting.
 
-## Diagnosing issues
+If maxBackupCount is 0, no backups are made.
 
-When something does not work as expected, you'd first edit the config file and set the logLevel to 2 or higher, and then you'd use the script from the command line (to make it easier to read the logging information). 
+If maxBackupCount is greater than zero the backups will be
+```
+    SomeFile.xhtml ->
+        SomeFile.xhtml.old
+        SomeFile.xhtml_1.old
+        SomeFile.xhtml_2.old
+        ...
+        SomeFile.xhtml_5.old
+```
+The SomeFile.xhtml.old (without numerical _n infix) is special: once made, it is never overwritten. 
 
-Try to avoid diagnostics with using the DropToScript wrapper: it is hard to read the logging info.
+It stores the content of the original file from before you ran the script for the first time.
 
-It is OK to add a `logLevel` and `logEntryExit` entry to a project-specific settings file.
+SomeFile.xhtml_1.old, SomeFile.xhtml_2.old... on the other hand rotate. The _1 file is the newest,
+the _5 file is the oldest.
 
 ## Command-line Use
 
@@ -134,3 +153,33 @@ The DropScriptTemplate.php starts with:
 and it is set to be an executable script.
 
 That means that any PHP scripts derived from this template can be used as command-line tools on Mac and Linux: no need to prefix the script with `/usr/bin/php ` to run it.
+
+## Logging
+
+The `DropScriptTemplate.php` contains logging infrastructure. 
+
+The idea is that anytime anything fails or causes something unexpected, a `log...` function should be called.
+
+In the config file, you can set a "logLevel" setting to 0, 1, 2, 3, or 4. 
+
+Depending on the number, more or less logging information will be provided. 
+
+The default when this is omitted is:
+```
+    "logLevel": 0
+```
+Also, most common functions have calls to `logEntry` and `logExit`.
+
+By changing your config file to have a `"logEntryExit": 1` setting this feature is turned on.
+
+At the same time, you also need to set `"logLevel": 3` (LOG_NOTE) - otherwise the entry/exit logging will be suppressed.
+
+This is useful for diagnosing issues.
+
+## Diagnosing issues
+
+When something does not work as expected, you'd first edit the config file and set the logLevel to 2 or higher, and then you'd use the script from the command line (to make it easier to read the logging information). 
+
+Try to avoid diagnostics with using the DropToScript wrapper: it is hard to read the logging info.
+
+It is OK to add a `logLevel` and `logEntryExit` entry to a project-specific settings file.
