@@ -1,3 +1,9 @@
+# Instructional Videos:
+
+https://app.box.com/s/0gbm9x889qxlwfu1ky9uf8bh09wp4py3
+https://app.box.com/s/mjrfys89fcfmdra9gwoiyyc04zxen5li
+https://app.box.com/s/tll0ypljvghmzsse1e1bjrhvg5fwzxxl
+
 ## Downloading
 
 To download a [release](/BCLibCoop/nnels-a11y-publishing/wiki/Creating-Release-Versions-Of-ExtendScript-Tools) version, right-click the link below, and save or open in new window:
