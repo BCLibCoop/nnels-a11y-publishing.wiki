@@ -1,5 +1,7 @@
 [Style Cleanup Script Documentation](/BCLibCoop/nnels-a11y-publishing/wiki/StyleCleanup-Script-Documentation)
 
+[AutoTitle Documentation](/BCLibCoop/nnels-a11y-publishing/wiki/AutoTitle-Documentation)
+
 [UpdateClass Documentation](/BCLibCoop/nnels-a11y-publishing/wiki/UpdateClass-Documentation)
 
 [DropToScript Documentation](/BCLibCoop/nnels-a11y-publishing/wiki/DropToScript-Documentation)
