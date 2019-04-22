@@ -18,7 +18,7 @@ Download the Zip, and decompress it. At the time of this writing it looked like 
 
 ![Click the Zip Link](images/zipclick.png)
 
-Unzip the downloaded archive, and move the whole unzipped folder to a convenient location. 
+Unzip the downloaded archive, and move the whole unzipped directory to a convenient location. 
 
 I moved it into the 'Documents' directory.
 
@@ -33,7 +33,7 @@ In my case, the full path is
 C:\Users\Kris Coppieters\Documents\php-7.3.4-Win32-VC15-x64\php.exe
 ```
 
-# Optional: configure your path to include the PHP folder
+# Optional: configure your path to include the PHP directory
 
 You can optionally add the path to the php.exe file to your system settings.
 
