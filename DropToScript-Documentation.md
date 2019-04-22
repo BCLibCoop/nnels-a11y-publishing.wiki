@@ -16,7 +16,10 @@ After you do that, any dropped files will be processed with the pre-selected Dro
 
 # Installing
 
-Windows install - downloadable videos: 
+## Downloadable Videos
+  
+### Windows
+
   https://app.box.com/s/ch7nqbbeuw4bqlbs5k9a71t9n85jd9fe
   https://app.box.com/s/8nobrjxxmewstbkomii3mpf40pghst99
 
