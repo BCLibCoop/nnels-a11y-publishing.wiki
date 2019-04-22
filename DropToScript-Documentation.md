@@ -58,7 +58,7 @@ On some older versions of Windows, you will find the app does not work because o
 
 If that is the case, download and install the file ReleaseVersions/vc_redist.x86.exe 
 
-# Configuring
+# Install and Configure
 
 The DropToScript app needs to have access to a PHP program installed on your computer.
 
