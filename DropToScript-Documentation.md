@@ -86,42 +86,15 @@ This only needs to be done immediately after downloading.
 
 ### Downloading PHP
 
-On Windows, you will need to download one or other version of PHP, install it, and then configure the DropToScript app so it knows where to find the PHP program.
+This only needs to happen once. You do not need to do it again after you download an update to the DropToScript app.
 
-There are many ways to achieve this; below the steps I used on Windows 10 to install the app.
-
-Visit the PHP download site:
-
-https://www.php.net/downloads.php
-
-Pick a recent version (e.g. I picked PHP 7.3.4), then click 'Windows Downloads'. At the time of this writing it looked like this:
-
-![PHP Sample Downloads Page](images/phpdownloads.png)
-
-As far as I know any of the versions will work; I picked the 64-bit thread safe version.
-
-Download the Zip, and decompress it. At the time of this writing it looked like this:
-
-![Click the Zip Link](images/zipclick.png)
-
-Unzip the downloaded archive, and move the whole unzipped folder to a convenient location. 
-
-I moved it into the 'Documents' directory.
-
-![Click the Zip Link](images/extracttodocuments.png)
-
-I now have php.exe on my computer. 
-
-![Click the Zip Link](images/phpindir.png)
-
-In my case, the full path is 
-```
-C:\Users\Kris Coppieters\Documents\php-7.3.4-Win32-VC15-x64\php.exe
-```
+https://github.com/BCLibCoop/nnels-a11y-publishing/wiki/Installing-PHP-on-Windows
 
 ### Configuring the app
 
-Double-click the DropToScript app icon (or the shortcut you might have created).
+This needs to happen every time you update the DropToScript app on your computer.
+
+After unzipping, double-click the DropToScript app icon (or the shortcut you might have created).
 
 Some versions of Windows will bring up a warning dialog. Allow the app to run. 
 
