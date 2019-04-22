@@ -16,6 +16,10 @@ After you do that, any dropped files will be processed with the pre-selected Dro
 
 # Installing
 
+Windows install - downloadable videos: 
+  https://app.box.com/s/ch7nqbbeuw4bqlbs5k9a71t9n85jd9fe
+  https://app.box.com/s/8nobrjxxmewstbkomii3mpf40pghst99
+
 You can download the DropToScript app, bundled with any available DropScripts from here:
 
 https://github.com/BCLibCoop/nnels-a11y-publishing/tree/master/ReleaseVersions
@@ -93,8 +97,6 @@ https://github.com/BCLibCoop/nnels-a11y-publishing/wiki/Installing-PHP-on-Window
 ### Configuring the app
 
 Downloadable video:
-
-https://app.box.com/s/8nobrjxxmewstbkomii3mpf40pghst99
 
 This needs to happen every time you update the DropToScript app on your computer.
 
