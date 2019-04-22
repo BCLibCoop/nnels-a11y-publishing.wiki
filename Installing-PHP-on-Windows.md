@@ -8,7 +8,7 @@ On Windows, you will need to download one or other version of PHP, install it, a
 
 There are many ways to achieve this; below the steps I used on Windows 10 to install the app.
 
-# Downloading PHP
+## Downloading PHP
 
 Visit the PHP download site:
 
@@ -39,7 +39,7 @@ In my case, the full path is
 C:\Users\Kris Coppieters\Documents\php-7.3.4-Win32-VC15-x64\php.exe
 ```
 
-# Optional: configure your path to include the PHP directory
+## Optional: configure your path to include the PHP directory
 
 You can optionally add the path to the php.exe file to your system settings.
 
