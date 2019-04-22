@@ -36,7 +36,7 @@ When one of the EPUB files (e.g. `WaterlooExpress_int-1.xhtml`) from the above s
 
 The program logic follows a hierarchy for resolving settings. At the bottom level, the DropScriptTemplate.php contains some settings 'baked in'.
 
-These settings are then augmented and.or overridden by a settings next to the .php file (e.g. `AutoTitle.config.txt`...).
+These settings are then augmented and/or overridden by a settings next to the .php file (e.g. `AutoTitle.config.txt`...).
 
 These settings, in turn, are again augmented or overridden by a settings file of the correct name embedded in the EPUB project.
 
