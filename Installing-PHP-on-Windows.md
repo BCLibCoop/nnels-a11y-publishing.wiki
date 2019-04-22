@@ -1,6 +1,8 @@
-Link to downloadable video:
+# Instructional Video
 
 https://app.box.com/s/ch7nqbbeuw4bqlbs5k9a71t9n85jd9fe
+
+# Written instructions 
 
 On Windows, you will need to download one or other version of PHP, install it, and then configure the DropToScript app so it knows where to find the PHP program.
 
