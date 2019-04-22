@@ -1,6 +1,6 @@
 # Config files
 
-The DropScriptTemplate.php provides has support for configuration files. 
+The DropScriptTemplate.php provides support for configuration files. 
 
 This functionality is shared between all the DropScripts which are based on DropScriptTemplate.php (AutoTitle.php, UpdateClass.php...).
 
