@@ -16,7 +16,7 @@ After you do that, any dropped files will be processed with the pre-selected Dro
 
 # Installing
 
-## Downloadable Videos
+## Downloadable Instructional Videos
   
 ### Windows
 
