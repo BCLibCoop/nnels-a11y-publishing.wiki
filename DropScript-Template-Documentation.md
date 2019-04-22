@@ -4,7 +4,7 @@ The DropScriptTemplate.php provides has support for configuration files.
 
 This functionality is shared between all the DropScripts which are based on DropScriptTemplate.php (AutoTitle.php, UpdateClass.php...).
 
-Configuration files are JSON-based text files which can contain any settings your script might want to use.
+Configuration files are JSON-based text files which can contain any settings the DropScript might need.
 
 Setting names in these files are double-quoted, and they are case-sensitive.
 
@@ -12,55 +12,42 @@ The config files are not space-sensitive.
 
 In the sample files I've moved individual settings to a separate line for readability. The setting separator character is a comma, which is to be used to separate multiple settings.
 
-Some shared settings are pre-defined by the DropScriptTemplate.php. 
+Some shared settings have values that are pre-defined by the DropScriptTemplate.php. 
 
-In a config file, you can either override some predefined default settings, or you can add new, script-specific settings as desired.
+In a config file, you can either override some predefined default settings, or you can set script-specific settings as desired.
 
-## Global vs project-specific settings
+## Global vs Project-Specific Settings
 
 Config files are retrieved from two possible locations. 
 
-First of all, you can store a config file 'beside' the script PHP file. 
+First of all, you can store a config file 'beside' the PHP file for the DropScript.
 
-For an example, look at the screenshot further down: you should see MyNewScript.config.txt next to MyNewScript.php.
+For an example, look at the screenshot below: you should see MyNewScript.config.txt next to MyNewScript.php.
 
 This is the 'global' config file. Here, a user of the script can set up their system-wide configuration options. 
 
-Additionally, config files can also be retrieved from the parent folder of a file being processed. 
+Additionally, config files can also be retrieved from the parent folder of a file being processed (most often the OEBPS folder for the exploded EPUB). 
 
 This is to allow project-specific settings. 
 
-This way, a user could set up the script one way, and then override those settings for just one particular EPUB. 
+This way, a user could set up the script one way, and then override some of those settings for just one particular EPUB. 
 
 ![Script Settings](images/scriptsettings.png)
 
-When one of the EPUB files (e.g. `WaterlooExpress_int-1.xhtml`) from the above screenshot is processed with the `MyNewScript.php` script, it will prioritize the leftmost settings file. 
+When one of the EPUB files (e.g. `WaterlooExpress_int-1.xhtml`) from the above screenshot is processed with the `MyNewScript.php` script, the script will prioritize the leftmost settings file. 
 
-The program logic follows a hierarchy for resolving settings. At the bottom level, the DropScriptTemplate.php contains some settings 'baked in'.
+The program logic follows a hierarchy for resolving settings. 
 
-These settings are then augmented and/or overridden by a settings next to the .php file (e.g. `AutoTitle.config.txt`...).
+At the bottom level, the DropScriptTemplate.php contains some settings 'baked in'.
 
-These settings, in turn, are again augmented or overridden by a settings file of the correct name embedded in the EPUB project.
+These settings are then augmented and/or overridden by a config file next to the .php file (e.g. `AutoTitle.config.txt`...).
+
+These settings, in turn, are further augmented or overridden by a settings file of the correct name embedded in the EPUB project.
 
 The settings files need not contain all possible settings. 
 
-They only needs to specify what is different from the global or baked-in settings.
+They only need to specify what is different from the global or baked-in settings.
 
-## Default Settings
-
-The default settings that are baked in are:
-```
-{
-  "acceptFileNameExtensions": [ "html", "htm", "xhtml", "xht" ],
-  "backupFileNameExtension": "old",
-  "maxBackupCount": 5,
-  "logLevel": 0,
-  "logEntryExit": 0,
-  "logToFile": 0,
-  "logToConsole": 1,
-  "ignoreDOMParserErrors": 1
-}
-```
 ## Backup Of Dropped Files
 
 By default, when a file is processed by a script based on this DropScriptTemplate.php, one or more backups will be retained.
@@ -143,7 +130,6 @@ https://github.com/BCLibCoop/nnels-a11y-publishing/tree/master/DropScripts/DropS
 
 It contains some ready-made infrastructure for useful features.
 
-
 ## Basic Structure
 
 Any DropScript based on this template has two areas: a common area which is shared between all scripts derived from this template, and a custom area where the actual 'meat' of the script is located.
@@ -190,6 +176,21 @@ and it is set to be an executable script.
 
 That means that any PHP scripts derived from this template can be used as command-line tools on Mac and Linux: no need to prefix the script with `/usr/bin/php ` to run it.
 
+## Default Settings
+
+The default settings that are baked in are:
+```
+{
+  "acceptFileNameExtensions": [ "html", "htm", "xhtml", "xht" ],
+  "backupFileNameExtension": "old",
+  "maxBackupCount": 5,
+  "logLevel": 0,
+  "logEntryExit": 0,
+  "logToFile": 0,
+  "logToConsole": 1,
+  "ignoreDOMParserErrors": 1
+}
+```
 ## Logging
 
 The `DropScriptTemplate.php` contains logging infrastructure. 
