@@ -6,7 +6,7 @@ https://app.box.com/s/z8ey02x87o210zy0z4ulxrsbj7hc716u
 
 The included ReadMe file contains the documentation, which can be found here:
 
-https://github.com/BCLibCoop/nnels-a11y-publishing/blob/master/DropScripts/UpdateClass/UpdateClass.ReadMe.txt
+https://github.com/BCLibCoop/nnels-a11y-publishing/blob/master/DropScripts/UpdateClass/UpdateClass.ReadMe.md
 
 # More Info
 
