@@ -7,7 +7,7 @@ https://app.box.com/s/e2mzf84wsac4aktffm0s81uhy70vts1y
 
 The included ReadMe file contains the documentation, which can be found here:
 
-https://github.com/BCLibCoop/nnels-a11y-publishing/blob/master/DropScripts/AutoTitle/AutoTitle.ReadMe.txt
+https://github.com/BCLibCoop/nnels-a11y-publishing/blob/master/DropScripts/AutoTitle/AutoTitle.ReadMe.md
 
 # More Info
 
